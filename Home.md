@@ -1,1 +1,1 @@
-Welcome to the LearningAzureFunctions wiki!
+Welcome to the LearningAzureFunctions wiki! TEST
